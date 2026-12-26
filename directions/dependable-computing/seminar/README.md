@@ -6,6 +6,8 @@ Dependability, guarantees and side effects of PRAC based Rowhammer mitigations
 
 The core contains four papers: WMB, QPRAC, Chronus and [SALT](papers/qureshi-2026-salt.md). SALT was added since the other three accept PRAC's blast-radius assumption, and it is the paper that questions it. GPUHammer and PRowhammer are no longer part of the core.
 
+[LeakyHammer](papers/bostanci-2025-leakyhammer.md) has a seminar note as supporting literature for the timing channel in WMB. It stays outside the core.
+
 The written survey covers all four papers. The 15-minute talk concentrates on two or three of them.
 
 SALT's artifact uses its own simulator, memsim, so it does not extend the Ramulator2 work planned for WMB, QPRAC and Chronus.

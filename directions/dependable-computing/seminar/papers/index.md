@@ -11,6 +11,8 @@ As of 26 December 2026, the core set contains four papers. The written survey co
 | [Chronus](canpolat-2025-chronus.md) | HPCA 2025 | connect RowHammer thresholds to PRAC security and scaling cost |
 | [SALT](qureshi-2026-salt.md) | HPCA 2026 | question the blast-radius assumption behind PRAC's integrity guarantee |
 
+[LeakyHammer](bostanci-2025-leakyhammer.md) (MICRO 2025) has a reading note here as supporting literature for WMB. It is not a fifth core paper.
+
 The [GPUHammer](lin-2025-gpuhammer.md) and [PRowhammer](shukla-2026-prowhammer.md) notes are kept here, although both papers left the core in December 2026.
 
 The existing WMB and QPRAC seminar files remain deliberate copies with their original reading notes preserved; they do not synchronize automatically. The other seminar entries link to the maintained direction notes for sources and evidence, avoiding additional independent bibliographies.
