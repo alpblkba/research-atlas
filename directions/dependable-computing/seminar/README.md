@@ -1,6 +1,16 @@
 # CDNC dependable computing seminar, WS 2026/27
 
-## Current seminar status, 4 November 2026
+## Current seminar status, 26 December 2026
+
+Dependability, guarantees and side effects of PRAC based Rowhammer mitigations
+
+The core contains four papers: WMB, QPRAC, Chronus and [SALT](papers/qureshi-2026-salt.md). SALT was added since the other three accept PRAC's blast-radius assumption, and it is the paper that questions it. GPUHammer and PRowhammer are no longer part of the core.
+
+The written survey covers all four papers. The 15-minute talk concentrates on two or three of them.
+
+SALT's artifact uses its own simulator, memsim, so it does not extend the Ramulator2 work planned for WMB, QPRAC and Chronus.
+
+## Earlier status, 4 November 2026
 
 RowHammer Across Modern Memory Architectures: Attacks, Defenses, and AI Security
 
@@ -28,7 +38,7 @@ WMB/Ramulator2 remains first; PRowhammer remains an optional later demonstration
 
 ## Earlier proposal
 
-The following text records the earlier two-paper proposal and is preserved as historical context; the five-paper selection above is current.
+The following text records the earlier two-paper proposal and is preserved as historical context; the current selection is at the top of this page.
 
 Proposed subject: Security and performance trade-offs of architectural Rowhammer mitigations, anchored on When Mitigations Backfire and QPRAC.
 

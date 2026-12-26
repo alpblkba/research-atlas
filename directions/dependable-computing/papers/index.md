@@ -1,22 +1,30 @@
 # Papers: dependable computing
 
-These are the sources I can return to for this direction. Each note records how far the source check went. The 4 November 2026 seminar set contains 19 named papers under RowHammer Across Modern Memory Architectures: Attacks, Defenses, and AI Security.
+These are the sources I can return to for this direction. Each note records how far the source check went. The 4 November 2026 seminar set contains 19 named papers under RowHammer Across Modern Memory Architectures: Attacks, Defenses, and AI Security. SALT joined the core on 26 December 2026, and GPUHammer and PRowhammer left it.
 
 ## Core seminar literature
 
-Five selected papers; four deep reads and one focused/short read (QPRAC).
+Four selected papers on PRAC-based mitigation.
 
 | Paper | Venue | Why chosen / role |
 |---|---|---|
 | [When Mitigations Backfire](woo-2025-when-mitigations-backfire.md) | ISCA 2025 | the central case of a protection mechanism introducing a different security exposure |
 | [QPRAC](woo-2025-qprac.md) | HPCA 2025 | establish PRAC, ABO, RFM and mitigation-queue concepts needed for WMB |
 | [Chronus](canpolat-2025-chronus.md) | HPCA 2025 | connect RowHammer thresholds to PRAC security and scaling cost |
+| [SALT](qureshi-2026-salt.md) | HPCA 2026 | question the blast-radius assumption behind PRAC's integrity guarantee |
+
+## Former core papers
+
+Both GPU papers were in the core until December 2026. Their notes stay in the catalogue.
+
+| Paper | Venue | Earlier role |
+|---|---|---|
 | [GPUHammer](lin-2025-gpuhammer.md) | USENIX Security 2025 | compare GPU GDDR6 organization, access behavior and refresh constraints with CPU DRAM |
 | [PRowhammer](shukla-2026-prowhammer.md) | ISCA 2026 | expose the dependency of GPU execution on host DRAM and shared libraries |
 
 ## Citation-only supporting literature
 
-These 12 papers supply background or bounded comparisons. They do not enlarge the five-paper core.
+These 12 papers supply background or bounded comparisons. They do not enlarge the core.
 
 | Paper | Venue | Why chosen / role |
 |---|---|---|
